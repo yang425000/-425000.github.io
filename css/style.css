@@ -296,6 +296,41 @@ h3 {
   font-size: 14px;
 }
 
+/* Route summary table */
+.route-table {
+  margin-bottom: 64px;
+}
+
+.route-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fffdf8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(70, 58, 42, 0.07);
+}
+
+.route-table th,
+.route-table td {
+  padding: 15px 18px;
+  text-align: left;
+  border-bottom: 1px solid #e1d8c9;
+}
+
+.route-table th {
+  background: #314d3b;
+  color: #fff;
+  font-weight: 600;
+}
+
+.route-table tr:last-child td {
+  border-bottom: none;
+}
+
+.route-table tbody tr:hover {
+  background: #f3ece0;
+}
+
 /* Tips page */
 .tips-layout {
   display: grid;
@@ -386,5 +421,32 @@ h3 {
 
   .page-title {
     padding-top: 34px;
+  }
+}
+
+@media (max-width: 650px) {
+  .route-table table,
+  .route-table thead,
+  .route-table tbody,
+  .route-table th,
+  .route-table td,
+  .route-table tr {
+    display: block;
+  }
+
+  .route-table thead {
+    display: none;
+  }
+
+  .route-table tr {
+    border-bottom: 1px solid #e1d8c9;
+  }
+
+  .route-table td::before {
+    content: attr(data-label);
+    display: block;
+    font-weight: 700;
+    color: #314d3b;
+    margin-bottom: 4px;
   }
 }
